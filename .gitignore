@@ -1,0 +1,130 @@
+# ========================================================================
+# .gitignore for syrac-extremal-fourier
+#
+# This repository intentionally publishes ONLY the following files:
+#   preprint.pdf, preprint.tex
+#   README.md, LICENSE, .gitignore
+#   preprint_data_n21.json
+#   final_data.py, final_data_highres.py, verify_psi.py
+#
+# Everything else (development versions, intermediate data, GCP scripts,
+# OS junk, build artefacts, internal planning docs) is excluded.
+# ========================================================================
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+
+# --- Linux ---
+.fuse_hidden*
+.directory
+.Trash-*
+
+# --- Windows ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Editors / IDE ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.bak
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.ipynb
+
+# --- Environment / secrets ---
+.env
+.envrc
+*.key
+*.pem
+credentials.json
+secrets.*
+
+# --- LaTeX build artefacts ---
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.nav
+*.snm
+*.vrb
+
+# --- Computation intermediate files ---
+partial_n*.json
+data_n*.json
+combined_n*.json
+log*.txt
+log_*.txt
+pid*.txt
+*.pkl
+
+# --- Development versions of preprint (not for publication) ---
+preprint_v*.tex
+preprint_v*.pdf
+preprint_v*.aux
+preprint_v*.log
+preprint_v*.out
+preprint_final.tex
+preprint_final.pdf
+README_v*.md
+
+# --- Old / intermediate data files (not for publication) ---
+preprint_data.json
+preprint_data_v*.json
+preprint_data_n19.json
+highprec_data.json
+
+# --- Development / scratch scripts (not for publication) ---
+final_data_v*.py
+final_data_gcp*.py
+psi_direct.py
+psi_final.py
+psi_n*.py
+highprec*.py
+powers_of_2*.py
+syrac_bad_xi.py
+syrac_extended.py
+syrac_fast.py
+syracuse_rv.py
+debug_psi.py
+test_*.py
+test_*.json
+
+# --- Internal / submission planning (do not publish) ---
+submission_drafts.md
+gcp_setup_guide.md
+NOTES.md
+TODO.md
+journal.txt
+
+# --- Distribution bundles (do not commit) ---
+syrac-extremal-fourier-*.zip
+*.tar.gz
+*.tgz
+dist/
+build/
